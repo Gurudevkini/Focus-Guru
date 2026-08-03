@@ -1,4 +1,5 @@
-# FocusGuru-WEB
+# Focus-Guru
+Personal Project to miminize the distractions and a Focus on one thing at a Time
 
 FocusGuru-WEB is a productivity web application designed to help users stay focused by limiting distractions and promoting effective time management. This application allows users to set up focus sessions, configure allowed websites, and receive reminders when they navigate to disallowed websites.
 
@@ -23,21 +24,18 @@ Follow the steps below to set up and run the application locally:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Aadarsh6/FocusGuru-WEB.git
-   cd FocusGuru-WEB
+   git clone https://github.com/Gurudevkini/Focus-Guru.git
+   cd Focus-Guru
+   ```
 
 2. Install dependencies:
-```bash
-npm install
-```
-
+   ```bash
+   npm install
+   ```
 
 3. Start the development server:
-```bash
-npm run dev
-```
+   ```bash
+   npm run dev
+   ```
 
-4. Open the application in your browser at 
-```bash
-http://localhost:3000.
-```
+4. Open the application in your browser at `http://localhost:5173`.
