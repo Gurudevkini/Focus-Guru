@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+
+html, body {
+  background-color: #000000; /* Ensure dark background */
+}
+
+body {
+  margin: 0;
+}
+
+/* ✅ CORRECT LENIS SETUP */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Custom Ant Design Table Styles for Dark Theme */
+.custom-ant-table .ant-table {
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+.custom-ant-table .ant-table-thead > tr > th {
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+.custom-ant-table .ant-table-tbody > tr > td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+.custom-ant-table .ant-table-tbody > tr:hover > td {
+  background: rgba(255, 255, 255, 0.02) !important;
+}
+.custom-ant-table .ant-table-empty .ant-table-placeholder {
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+.custom-ant-pagination .ant-pagination-item a {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+.custom-ant-pagination .ant-pagination-item-active {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+.custom-ant-pagination .ant-pagination-item-active a {
+  color: #10b981 !important;
+}
+.custom-ant-pagination .ant-pagination-item-link {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+.custom-ant-pagination .ant-pagination-options-size-changer.ant-select .ant-select-selector {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Custom Webkit Scrollbar for horizontal scrolling (e.g., Heatmap) */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
